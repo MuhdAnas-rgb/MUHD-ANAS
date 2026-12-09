@@ -19,11 +19,14 @@
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=MuhdAnas-rgb&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
----
 [![](https://komarev.com/ghpvc/?username=MuhdAnas-rgb&icon=0&color=0)](https://visitcount.itsvg.in)
-
+![](https://github-contributor-stats.vercel.app/api?username=MuhdAnas-rgb&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<--Snake Game Repo view -->
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation"/>
+</div>
+---
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --># 💫 About Me:
 🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
 
